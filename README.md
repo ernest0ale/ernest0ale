@@ -5,7 +5,7 @@
 </div>
 
 ## 👨‍💻 Perfil Profesional
-Estudiante de **2do año de Ingeniería Informática** en la CUJAE (Universidad Tecnológica de La Habana José Antonio Echeverría), con enfoque en **desarrollo frontend y desarrollo web**. Fundador y líder de **Sazón Habana**, emprendimiento gastronómico desarrollado junto a compañeros de la facultad. Combino formación académica sólida en programación (C, C++, Java) con experiencia práctica en tecnologías web (HTML5, CSS3, JavaScript, React, Next.js). Busco mi **primera oportunidad laboral como desarrollador junior**, aportando iniciativa, aprendizaje continuo y capacidad de liderazgo de equipos.
+Estudiante de **2do año de Ingeniería Informática** en la Universidad Tecnológica de La Habana José Antonio Echeverría (CUJAE), con enfoque en **desarrollo frontend y desarrollo web**. Fundador y líder de **Sazón Habana**, emprendimiento gastronómico desarrollado junto a compañeros de la facultad. Combino formación académica sólida en programación (C, C++, Java) con experiencia práctica en tecnologías web (HTML5, CSS3, JavaScript, React, Next.js). Busco mi **primera oportunidad laboral como desarrollador junior**, aportando iniciativa, aprendizaje continuo y capacidad de liderazgo de equipos.
 
 ## 🎯 Objetivos
 - Obtener mi primera oportunidad laboral como **desarrollador junior** (frontend / desarrollo web).
@@ -15,18 +15,18 @@ Estudiante de **2do año de Ingeniería Informática** en la CUJAE (Universidad 
 ## 💼 Liderazgo & Experiencia en Proyectos
 
 ### 🍽️ Fundador y Jefe de Proyecto — Sazón Habana
-*(Emprendimiento propio en desarrollo activo junto a compañeros de la facultad — repositorio privado)*
+*(Emprendimiento propio en desarrollo activo)*
 - Ideación, creación y dirección de un emprendimiento gastronómico.
 - Coordinación del equipo de desarrollo y definición de la identidad visual del proyecto.
 - Rol: **idea original, jefe de proyecto y publicador**.
 
 ### 🛍️ Desarrollador y Publicador — GavyMontez Creaciones
-*(Web catálogo para emprendimiento — repositorio privado, deploy en Vercel pausado)*
+*(Web catálogo para emprendimiento)*
 - Desarrollo integral de una web catálogo: diseño, estructura y presentación de productos.
 - Rol: **desarrollador y publicador de la plataforma**.
 
 ### 🏪 Desarrollador — NexoShop
-*(Aplicación de escritorio propia — repositorio privado, sin release público aún)*
+*(Aplicación de escritorio propia, sin release público aún)*
 - Primera aplicación de escritorio desarrollada con **C++, SQLite3 y Qt 5.3.0**.
 - Evolución de un proyecto académico hacia un sistema de gestión de inventario y ventas adaptable a cualquier tienda.
 - Rol: **desarrollador único**.
